@@ -1,0 +1,107 @@
+.title {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 40px;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 24px;
+}
+
+.grid,
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card,
+.car-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+
+  padding: 15px;
+
+  transition: 0.2s;
+}
+
+.card:hover,
+.car-card:hover {
+  transform: translateY(-4px);
+}
+
+.card img,
+.car-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3,
+.car-card h2 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+}
+
+.card p,
+.car-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: black !important;
+  margin-top: 10px !important;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+button:first-child {
+  background: #007bff;
+}
+
+button:last-child {
+  background: #444;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 700px) {
+
+  .title {
+    font-size: 30px;
+  }
+
+}

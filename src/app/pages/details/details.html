@@ -1,0 +1,32 @@
+@if (car) {
+
+  <div class="details">
+
+    <img
+      [src]="car.imageUrl"
+      width="400"
+    >
+
+    <h1>
+      {{ car.brand }} {{ car.model }}
+    </h1>
+
+    <p>
+      Year: {{ car.year }}
+    </p>
+
+    <p>
+      Price: {{ car.price }} ₾
+    </p>
+
+    <p>
+      Fuel: {{ car.fuelType }}
+    </p>
+
+    <button>
+      Add To Cart
+    </button>
+
+  </div>
+
+}

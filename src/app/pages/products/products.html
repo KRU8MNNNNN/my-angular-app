@@ -1,0 +1,30 @@
+<h1 class="title">Cars</h1>
+
+@if(loading){
+  <p class="loading">Loading...</p>
+}
+@else{
+
+  <div class="grid">
+
+    @for(car of cars; track car.id){
+      <div class="card">
+
+        <img [src]="car.imageUrl1 || 'https://via.placeholder.com/300'">
+
+        <h3>{{ car.brand }} {{ car.model }}</h3>
+
+        <p>{{ car.year }}</p>
+        <p class="price">${{ car.price }}</p>
+
+        <div class="btns">
+          <button (click)="addToCart(car)">Add</button>
+          <button routerLink="/details/{{car.id}}">Details</button>
+        </div>
+
+      </div>
+    }
+
+  </div>
+
+}

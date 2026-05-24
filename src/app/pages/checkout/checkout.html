@@ -1,0 +1,40 @@
+<h1 class="title">Checkout</h1>
+
+@if(success){
+  <div class="success">
+    Order placed successfully!
+  </div>
+}
+@else{
+
+  @if(cart.length === 0){
+    <p class="empty">Cart is empty</p>
+  }
+  @else{
+
+    <div class="summary">
+      <h2>Order Summary</h2>
+
+      @for(item of cart; track item.id){
+        <div class="row">
+          <span>{{ item.brand }} {{ item.model }}</span>
+          <span>{{ item.qty }} x ${{ item.price }}</span>
+        </div>
+      }
+
+      <h3>Total: ${{ total }}</h3>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="submit()" class="form">
+
+      <input formControlName="name" placeholder="Name">
+      <input formControlName="email" placeholder="Email">
+      <input formControlName="address" placeholder="Address">
+
+      <button type="submit">Place Order</button>
+
+    </form>
+
+  }
+
+}

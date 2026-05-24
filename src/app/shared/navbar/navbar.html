@@ -1,0 +1,20 @@
+<nav class="nav">
+
+  <a routerLink="/" class="logo">RentCar</a>
+
+  <div class="links">
+    <a routerLink="/products">Products</a>
+    <a routerLink="/cart">Cart ({{ cartCount }})</a>
+    <a routerLink="/checkout">Checkout</a>
+    <a routerLink="/user">Profile</a>
+
+    @if(!token){
+      <a routerLink="/signin">Login</a>
+      <a routerLink="/signup">Register</a>
+    }
+    @else{
+      <button (click)="logout()">Logout</button>
+    }
+  </div>
+
+</nav>

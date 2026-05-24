@@ -1,0 +1,83 @@
+header {
+  background: #393939;
+  color: white;
+  padding: 15px 25px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.2s;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+.logout-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.burger {
+  display: none;
+
+  background: none;
+  border: none;
+
+  color: white;
+  font-size: 28px;
+
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+
+  .burger {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+
+    background: #525252;
+
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    display: none;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+}

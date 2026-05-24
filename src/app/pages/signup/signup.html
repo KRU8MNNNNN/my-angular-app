@@ -1,0 +1,25 @@
+<h1>Sign Up</h1>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+
+  <input type="text" placeholder="First Name" formControlName="firstName">
+
+  <input type="text" placeholder="Last Name" formControlName="lastName">
+
+  <input type="number" placeholder="Age" formControlName="age">
+
+  <input type="email" placeholder="Email" formControlName="email">
+
+  <input type="password" placeholder="Password" formControlName="password">
+
+  <input type="text" placeholder="Address" formControlName="address">
+
+  <input type="text" placeholder="Phone" formControlName="phone">
+
+  <input type="text" placeholder="Zipcode" formControlName="zipcode">
+
+  <input type="text" placeholder="Avatar URL" formControlName="avatar">
+
+  <button type="submit">Register</button>
+
+</form>

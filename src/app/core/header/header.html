@@ -1,0 +1,71 @@
+<header>
+
+  <div class="nav-bar">
+
+    <div class="logo">
+      RentCar
+    </div>
+
+    <button
+      class="burger"
+      (click)="toggleMenu()"
+    >
+      ☰
+    </button>
+
+    <nav [class.open]="isOpen()">
+
+      <a routerLink="/" (click)="closeMenu()">
+        Home
+      </a>
+
+      <a routerLink="/about" (click)="closeMenu()">
+        About
+      </a>
+
+      <a routerLink="/contact" (click)="closeMenu()">
+        Contact
+      </a>
+
+      <a routerLink="/products" (click)="closeMenu()">
+        Cars
+      </a>
+
+      <a routerLink="/cart" (click)="closeMenu()">
+        Cart
+      </a>
+
+      <a routerLink="/checkout" (click)="closeMenu()">
+        Checkout
+      </a>
+
+      <a routerLink="/user" (click)="closeMenu()">
+        Profile
+      </a>
+
+      @if (!isLoggedIn()) {
+
+        <a routerLink="/signin" (click)="closeMenu()">
+          Sign In
+        </a>
+
+        <a routerLink="/signup" (click)="closeMenu()">
+          Sign Up
+        </a>
+
+      } @else {
+
+        <button
+          class="logout-btn"
+          (click)="logout()"
+        >
+          Logout
+        </button>
+
+      }
+
+    </nav>
+
+  </div>
+
+</header>

@@ -1,0 +1,44 @@
+.user {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+
+  background: white;
+  border-radius: 20px;
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+
+  text-align: center;
+}
+
+.user h1 {
+  font-size: 38px;
+  margin-bottom: 30px;
+}
+
+.user p {
+  font-size: 20px;
+  margin: 15px 0;
+  color: #444;
+}
+
+.user strong {
+  color: black;
+}
+
+@media (max-width: 700px) {
+
+  .user {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .user h1 {
+    font-size: 30px;
+  }
+
+  .user p {
+    font-size: 18px;
+  }
+
+}
